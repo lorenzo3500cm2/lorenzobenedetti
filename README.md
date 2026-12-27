@@ -1,18 +1,15 @@
-# Lorenzo Benedetti — personal website prototype
+# Lorenzo Benedetti — multipage prototype
 
-A static, English-language curatorial archive: HTML, CSS and vanilla JavaScript; no dependencies, external stylesheets, tracking, cookies, accounts or build steps.
+**Preview:** unzip the entire archive and open `index.html` in your browser. Keep the folders intact. No server, build command or account required.
 
-## Preview
-Open `index.html` in a browser. All sections and exhibition detail pages work locally, including archive search, period filters and browser back/forward. Public reference links need an internet connection.
+## GitHub Pages
+Upload the contents of the extracted folder (not the ZIP) to your own repository root. Every section is a separate HTML page, with twelve individual exhibition pages inside `exhibitions/`. The shared stylesheet `style.css` controls the visual identity for all pages. The font is Libre Baskerville, loaded from Google Fonts when online, with local Baskerville/Georgia fallbacks for offline use. The optional JavaScript only handles the filters and mobile menu; all links and content work without it.
 
-## GitHub Pages (only when ready to publish)
-Copy `index.html`, `style.css`, `app.js` and `.nojekyll` into the repository root or its chosen Pages source folder. Relative paths also work in project subdirectories. Enable Pages only after the owner has reviewed the content, images, dates and biography. The prototype deliberately includes a noindex meta tag; remove it only when the public site is ready to be indexed. No repository or site has been published.
+If your repository already contains the previous prototype, replace its `index.html`, `style.css` and `app.js` with these versions, then add all remaining HTML pages and folders. Nothing is published by this package itself. The prototype retains a noindex meta tag; remove it from each HTML page once you explicitly decide to publish and want Google indexing.
 
-## Edit content
-- `app.js`: exhibition records, sources and institutional chronology.
-- `index.html`: biography, writings, research and navigation.
-- `style.css`: editorial layout and responsive styles.
-- Dates and roles in the chronology follow information supplied by Lorenzo; public institutional profiles may have older or divergent date ranges. Resolve differences against the CV before publication, notably De Appel and the Sound Art Museum. No email address has been supplied.
-- Exhibition summaries are short editorial paraphrases, not original curatorial texts. Publications are an initial selection, not a complete bibliography.
-- The prototype is deliberately text-led. Add only approved original installation photographs and credits. The homepage contains title typography, not artwork reproductions.
-- Additional projects, complete checklists and full texts should be added from the owner’s archive. The selected archive is not exhaustive.
+## Content editing
+- Edit each HTML page directly in GitHub or a text editor.
+- Add a new exhibition by copying a detail page under `exhibitions/`, editing the content and adding its link to `exhibitions.html`. Add a `data-year` attribute to the archive link for the filter, and put artist names in its optional visually hidden span for searching.
+- Add approved installation photographs in `images/` with credits and alt text. Detail pages reference shared files through `../`.
+
+Content carries over from the original prototype: selected records and editorial summaries with public references, not a complete archive. No new biographical claims or exhibitions have been added. Confirm dates and institutional roles before publishing, notably De Appel and the Sound Art Museum. No email has been supplied and no artwork images have been reproduced.
