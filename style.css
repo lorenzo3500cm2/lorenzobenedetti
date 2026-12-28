@@ -168,4 +168,45 @@ nav a{padding:12px 0;border-top:1px solid var(--line)}
     .gallery-arrow:hover {
         opacity: 0.4;
     }
+}/* Navigation typography */
+
+.brand {
+    font-size: 30px;
+}
+
+.brand span {
+    font-size: 13px;
+    letter-spacing: .04em;
+}
+
+nav a {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.site-header {
+    padding-top: 26px;
+    padding-bottom: 26px;
+}
+
+@media (max-width: 780px) {
+    .brand {
+        font-size: 24px;
+    }
+
+    .brand span {
+        font-size: 11px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    .menu-toggle {
+        font-size: 17px;
+    }
+
+    .site-header {
+        padding: 18px 22px;
+    }
 }
