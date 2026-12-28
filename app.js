@@ -22,4 +22,48 @@ if(search&&period&&archive){
   period.addEventListener('change',filter);
   document.getElementById('reset').addEventListener('click',()=>{search.value='';period.value='';filter();search.focus()});
   filter();
-}
+}document.querySelectorAll(".exhibition-gallery").forEach(gallery => {
+
+    const figures = gallery.querySelectorAll("figure");
+
+    if (figures.length < 2) return;
+
+    let currentIndex = 0;
+
+    gallery.classList.add("gallery-enhanced");
+
+    const prev = document.createElement("button");
+    prev.type = "button";
+    prev.className = "gallery-arrow gallery-prev";
+    prev.setAttribute("aria-label", "Previous image");
+    prev.textContent = "←";
+
+    const next = document.createElement("button");
+    next.type = "button";
+    next.className = "gallery-arrow gallery-next";
+    next.setAttribute("aria-label", "Next image");
+    next.textContent = "→";
+
+    gallery.append(prev, next);
+
+    function showImage(index) {
+        figures.forEach((figure, i) => {
+            figure.classList.toggle("is-active", i === index);
+        });
+    }
+
+    prev.addEventListener("click", () => {
+        currentIndex =
+            (currentIndex - 1 + figures.length) % figures.length;
+        showImage(currentIndex);
+    });
+
+    next.addEventListener("click", () => {
+        currentIndex =
+            (currentIndex + 1) % figures.length;
+        showImage(currentIndex);
+    });
+
+    showImage(currentIndex);
+
+});
