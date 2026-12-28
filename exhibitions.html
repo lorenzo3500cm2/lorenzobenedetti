@@ -42,6 +42,61 @@
       .cv-heading h1 { font-size: clamp(35px, 9vw, 52px); }
       .cv-titles { font-size: clamp(23px, 6.4vw, 30px); line-height: 1.38; margin-top: 60px; }
     }
+
+    /* Minimal exhibition search */
+    .exhibition-search {
+      width: min(100%, 480px);
+      margin: 45px auto 0;
+      text-align: center;
+    }
+    .exhibition-search label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .exhibition-search-field {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #b6b6b6;
+    }
+    .exhibition-search-field:focus-within {
+      border-bottom-color: #222;
+    }
+    .exhibition-search input {
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+      background: transparent;
+      border: 0;
+      padding: 10px 0;
+      font: 400 19px/1.4 var(--serif);
+      color: #151515;
+    }
+    .exhibition-search input::placeholder { color: #757575; }
+    .exhibition-search input:focus { outline: none; }
+    .exhibition-search-icon {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 18px;
+      color: #757575;
+      margin-left: 12px;
+      pointer-events: none;
+    }
+    .exhibition-search-status {
+      margin-top: 9px;
+      font-size: 15px;
+      line-height: 1.4;
+      color: #676963;
+    }
+    .exhibition-search + .cv-titles { margin-top: clamp(42px, 6vw, 80px); }
+    .cv-titles [hidden], .exhibition-search[hidden] { display: none !important; }
+    @media (max-width: 560px) {
+      .exhibition-search { margin-top: 32px; }
+      .exhibition-search input { font-size: 17px; }
+    }
   </style>
   <script defer src="app.js"></script>
 </head>
@@ -62,125 +117,266 @@
     <div class="cv-heading">
       <h1><span class="cv-name">Lorenzo Benedetti</span><span class="cv-label">Exhibitions</span></h1>
     </div>
-    <div class="cv-titles">
+    <div class="exhibition-search" hidden>
+      <label for="exhibition-search-input">Search exhibitions</label>
+      <div class="exhibition-search-field">
+        <input id="exhibition-search-input" type="search"
+               placeholder="Search by year, place or artist"
+               autocomplete="off" aria-controls="exhibition-titles">
+        <svg class="exhibition-search-icon" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.4"
+             aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5"></circle>
+          <path d="M15.5 15.5L21 21"></path>
+        </svg>
+      </div>
+      <p class="exhibition-search-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="cv-titles" id="exhibition-titles">
       <a href="exhibitions/luna-australis.html">Luna Australis</a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/expositio-mundi.html">Expositio Mundi<sup aria-hidden="true">1</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/locus-solus-anche-le-statue-ricordano-il-futuro.html">Locus Solus - Anche le statue ricordano il futuro<sup aria-hidden="true">2</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/paolo-icaro-trattoria-ideale.html">Paolo Icaro - Trattoria ideale<sup aria-hidden="true">3</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ra-di-martino-kant-cant-can-can.html">Rä di Martino - Kant Can’t Can-can<sup aria-hidden="true">4</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ed-atkins.html">Ed Atkins<sup aria-hidden="true">5</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/expodemic.html">Expodemic<sup aria-hidden="true">6</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ibon-aranberri-quaderno-da-campo.html">Ibon Aranberri - Quaderno da campo<sup aria-hidden="true">7</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ra-di-martino-kant-cant.html">Rä di Martino - Kant Can’t<sup aria-hidden="true">8</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/diego-tonus-from-state-to-state.html">Diego Tonus - From State to State<sup aria-hidden="true">9</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/seth-siegelaub-tessuto-arte-teoria.html">Seth Siegelaub - Tessuto Arte Teoria<sup aria-hidden="true">10</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/benoit-maire-cinque-mani-logiche.html">Benoit Maire - Cinque mani logiche<sup aria-hidden="true">11</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/catherine-biocca-pov.html">Catherine Biocca - POV<sup aria-hidden="true">12</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/carla-accardi-scrivere-con-il-colore.html">Carla Accardi - Scrivere con il colore<sup aria-hidden="true">13</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/il-sogno-di-antonio-un-viaggio-tra-arte-e-tessuto.html">Il sogno di Antonio: un viaggio tra arte e tessuto<sup aria-hidden="true">14</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/blicken-aus-der-zeit-collection-perspectives.html">Blicken aus der Zeit, Collection perspectives<sup aria-hidden="true">15</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/andrea-francolino-venne-allesistenza-lo-spazio-beante.html">Andrea Francolino -Venne all’esistenza lo spazio beante<sup aria-hidden="true">16</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/metamorphosis-overdrive.html">Metamorphosis Overdrive<sup aria-hidden="true">17</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/la-luce-alpina.html">La Luce Alpina<sup aria-hidden="true">18</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/camouflage.html">Camouflage<sup aria-hidden="true">19</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/alex-hanimann-same-but-different.html">Alex Hanimann - Same But Different.<sup aria-hidden="true">20</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/olaf-nicolai-thats-a-god-forsaken-place-but-its-beautiful-isnt-it.html">Olaf Nicolai - That’s a God-forsaken place; but it’s beautiful, isn’t it?<sup aria-hidden="true">21</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pierre-bismuth-where-is-rocky-ii-promotional-occurences.html">Pierre Bismuth, Where is Rocky II? - Promotional Occurences<sup aria-hidden="true">22</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-humans.html">The Humans<sup aria-hidden="true">23</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/converter.html">Converter<sup aria-hidden="true">24</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/michael-dean-qualities-of-violence.html">Michael Dean - Qualities of Violence<sup aria-hidden="true">25</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/michael-e-smith.html">Michael E. Smith<sup aria-hidden="true">26</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/gerlach-en-koop.html">Gerlach en Koop<sup aria-hidden="true">27</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/dove-allouche.html">Dove Allouche<sup aria-hidden="true">28</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/francesco-arena-cratere.html">Francesco Arena - Cratere<sup aria-hidden="true">29</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-mer-paper-kunsthalle.html">Published by: MER. Paper Kunsthalle<sup aria-hidden="true">30</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mark-bain.html">Mark Bain<sup aria-hidden="true">31</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/nina-beier-e-marie-lund-the-object-lesson.html">Nina Beier e Marie Lund - The Object Lesson<sup aria-hidden="true">32</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rossella-biscotti-isola.html">Rossella Biscotti - Isola<sup aria-hidden="true">33</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/katinka-bock-the-sound-of-distance.html">Katinka Bock - The Sound of Distance<sup aria-hidden="true">34</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marinus-boezem-a-volo-duccello.html">Marinus Boezem - A volo d’uccello<sup aria-hidden="true">35</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/melanie-gilligan.html">Melanie Gilligan<sup aria-hidden="true">36</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rainer-ganahl-manhattan-marxism.html">Rainer Ganahl - Manhattan Marxism<sup aria-hidden="true">37</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kees-goudswaard.html">Kees Goudswaard<sup aria-hidden="true">38</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pedro-cabrita-reis-lifted-gaze.html">Pedro Cabrita Reis - Lifted Gaze<sup aria-hidden="true">39</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marc-nagtzaam.html">Marc Nagtzaam<sup aria-hidden="true">40</sup></a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/expositio-mundi.html">Expositio Mundi</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/locus-solus-anche-le-statue-ricordano-il-futuro.html">Locus Solus - Anche le statue ricordano il futuro</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/paolo-icaro-trattoria-ideale.html">Paolo Icaro - Trattoria ideale</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ra-di-martino-kant-cant-can-can.html">Rä di Martino - Kant Can’t Can-can</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ed-atkins.html">Ed Atkins</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/expodemic.html">Expodemic</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ibon-aranberri-quaderno-da-campo.html">Ibon Aranberri - Quaderno da campo</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ra-di-martino-kant-cant.html">Rä di Martino - Kant Can’t</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/diego-tonus-from-state-to-state.html">Diego Tonus - From State to State</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/seth-siegelaub-tessuto-arte-teoria.html">Seth Siegelaub - Tessuto Arte Teoria</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/benoit-maire-cinque-mani-logiche.html">Benoit Maire - Cinque mani logiche</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/catherine-biocca-pov.html">Catherine Biocca - POV</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/carla-accardi-scrivere-con-il-colore.html">Carla Accardi - Scrivere con il colore</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/il-sogno-di-antonio-un-viaggio-tra-arte-e-tessuto.html">Il sogno di Antonio: un viaggio tra arte e tessuto</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/blicken-aus-der-zeit-collection-perspectives.html">Blicken aus der Zeit, Collection perspectives</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/andrea-francolino-venne-allesistenza-lo-spazio-beante.html">Andrea Francolino -Venne all’esistenza lo spazio beante</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/metamorphosis-overdrive.html">Metamorphosis Overdrive</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/la-luce-alpina.html">La Luce Alpina</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/camouflage.html">Camouflage</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/alex-hanimann-same-but-different.html">Alex Hanimann - Same But Different.</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/olaf-nicolai-thats-a-god-forsaken-place-but-its-beautiful-isnt-it.html">Olaf Nicolai - That’s a God-forsaken place; but it’s beautiful, isn’t it?</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pierre-bismuth-where-is-rocky-ii-promotional-occurences.html">Pierre Bismuth, Where is Rocky II? - Promotional Occurences</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-humans.html">The Humans</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/converter.html">Converter</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/michael-dean-qualities-of-violence.html">Michael Dean - Qualities of Violence</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/michael-e-smith.html">Michael E. Smith</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/gerlach-en-koop.html">Gerlach en Koop</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/dove-allouche.html">Dove Allouche</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/francesco-arena-cratere.html">Francesco Arena - Cratere</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-mer-paper-kunsthalle.html">Published by: MER. Paper Kunsthalle</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mark-bain.html">Mark Bain</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/nina-beier-e-marie-lund-the-object-lesson.html">Nina Beier e Marie Lund - The Object Lesson</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rossella-biscotti-isola.html">Rossella Biscotti - Isola</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/katinka-bock-the-sound-of-distance.html">Katinka Bock - The Sound of Distance</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marinus-boezem-a-volo-duccello.html">Marinus Boezem - A volo d’uccello</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/melanie-gilligan.html">Melanie Gilligan</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rainer-ganahl-manhattan-marxism.html">Rainer Ganahl - Manhattan Marxism</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kees-goudswaard.html">Kees Goudswaard</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pedro-cabrita-reis-lifted-gaze.html">Pedro Cabrita Reis - Lifted Gaze</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marc-nagtzaam.html">Marc Nagtzaam</a>
       <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/dario-daronco-eidolon-3-illustrations-for-voice.html">Dario D’Aronco - (eidolon) 3 illustrations for voice</a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/koenraad-dedobbeleer.html">Koenraad Dedobbeleer<sup aria-hidden="true">41</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/jimmie-durham-the-center-of-the-world.html">Jimmie Durham - The Center of the World<sup aria-hidden="true">42</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/yona-friedman-jean-baptiste-decavele-architecture-without-building.html">Yona Friedman Jean-Baptiste Decavèle, - Architecture without building<sup aria-hidden="true">43</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/heidrun-holzfeind.html">Heidrun Holzfeind<sup aria-hidden="true">44</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rob-johannesma.html">Rob Johannesma<sup aria-hidden="true">45</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/benoit-maire.html">Benoît Maire<sup aria-hidden="true">46</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pipilotti-rist.html">Pipilotti Rist<sup aria-hidden="true">47</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/esther-kokmijer.html">Esther Kokmijer<sup aria-hidden="true">48</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/johan-nieuwenhuize.html">Johan Nieuwenhuize<sup aria-hidden="true">49</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beaufort-buiten-de-grenzen.html">Beaufort buiten de grenzen<sup aria-hidden="true">50</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mark-manders-alycota-frena.html">Mark Manders - Alycota Frena<sup aria-hidden="true">51</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ida-ekblad-the-root-cellar.html">Ida Ekblad - The Root Cellar<sup aria-hidden="true">52</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/falke-pisano.html">Falke Pisano<sup aria-hidden="true">53</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/riccardo-previdi-fraktur.html">Riccardo Previdi - Fraktur<sup aria-hidden="true">54</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-abake.html">Published by: Åbäke, Exhibited by De Vleeshal, Loaned by Zeeuwse Bibliotheek<sup aria-hidden="true">55</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/annie-ratti-the-shroom-project.html">Annie Ratti - The Shroom Project<sup aria-hidden="true">56</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-nomadic-muse.html">The Nomadic Muse<sup aria-hidden="true">57</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/room-with-broken-sentence.html">Mark Manders - Room with Broken Sentence<sup aria-hidden="true">58</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pipilotti-rist-grossmut-begatte-mich.html">Pipilotti Rist - Grossmut begatte Mich<sup aria-hidden="true">59</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mandla-reuter-a-plot.html">Mandla Reuter - A Plot<sup aria-hidden="true">60</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/fernando-sanchez-castillo-the-tension-between-two-forms-of-resistance.html">Fernando Sanchez Castillo - The Tension Between Two Forms of Resistance<sup aria-hidden="true">61</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/bojan-sarcevic-involuntary-twitch.html">Bojan Sarcevic - Involuntary Twitch<sup aria-hidden="true">62</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kelly-schacht-one-voice-makes-two-perspectives.html">Kelly Schacht - One Voice Makes Two Perspectives<sup aria-hidden="true">63</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/nedko-solakov-quiz-again.html">Nedko Solakov - Quiz (Again)<sup aria-hidden="true">64</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/hypothesys-for-an-exhibition.html">Hypothesys for an Exhibition<sup aria-hidden="true">65</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/remco-torenbosch-fault.html">Remco Torenbosch - Fault<sup aria-hidden="true">66</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/psychosculptures.html">Psychosculptures<sup aria-hidden="true">67</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beyond-the-dust.html">Beyond the Dust - Artists Documents Today<sup aria-hidden="true">68</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-castillo-corrales.html">Published by: Castillo Corrales<sup aria-hidden="true">69</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-roma-publication.html">Published by: Roma Publication<sup aria-hidden="true">70</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/screensaver-open-video-projects.html">Screensaver Open video projects<sup aria-hidden="true">71</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/in-deed-certificates-of-authenticity-in-art.html">In Deed: Certificates of Authenticity in Art<sup aria-hidden="true">72</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/unfolding.html">Unfolding 20 Years SBKM<sup aria-hidden="true">73</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/olaf-nicolai-innere-stimme.html">Olaf Nicolai, (Innere Stimme)<sup aria-hidden="true">74</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beyond-the-fragile-geometry-of-sculpture.html">Beyond the Fragile Geometry of Sculpture<sup aria-hidden="true">75</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/autumn-of-modernism.html">Autumn of Modernism<sup aria-hidden="true">76</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/la-notte.html">La Notte<sup aria-hidden="true">77</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/le-jardin-du-sentier-qui-bifurquent.html">Le jardin du sentier qui bifurquent<sup aria-hidden="true">78</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/les-sculptures-meurent-aussi.html">Les sculptures meurent aussi<sup aria-hidden="true">79</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/carla-accardi-trifft-lucio-fontana.html">Carla Accardi trifft Lucio Fontana<sup aria-hidden="true">80</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marta-schweigt-garde-le-silence-le-silence-te-gardera.html">Marta Schweigt, garde le silence, le silence te gardera<sup aria-hidden="true">81</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ad-absurdum.html">Ad Absurdum<sup aria-hidden="true">82</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/wenn-eine-reisende-in-einem-winternacht.html">Wenn eine reisende in einem Winternacht<sup aria-hidden="true">83</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/andreas-hofer-the-long-tomorrow.html">Andreas Hofer - The Long Tomorrow<sup aria-hidden="true">84</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/antonios-dream-a-journey-through-art-and-textile.html">Antonio’s Dream: A Journey Through Art and Textile<sup aria-hidden="true">85</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kronos-e-kairos.html">Kronos e Kairos<sup aria-hidden="true">86</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rossella-biscotti-clara-and-other-specimens.html">Rossella Biscotti, Clara and Other Specimens<sup aria-hidden="true">87</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sculture-as-history.html">Sculture as History,<sup aria-hidden="true">88</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/laurent-montaron-dioramas.html">Laurent Montaron Dioramas<sup aria-hidden="true">89</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/on-site.html">On Site<sup aria-hidden="true">90</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marinus-boezem.html">Marinus Boezem<sup aria-hidden="true">91</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/tomaso-de-luca-the-passive-vampire.html">Tomaso De Luca, The Passive Vampire<sup aria-hidden="true">92</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sculptures-also-die.html">Also Sculptures Die<sup aria-hidden="true">93</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/textile-as-art.html">Textile as Art<sup aria-hidden="true">94</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/renee-green-tracing.html">Renée Green Tracing<sup aria-hidden="true">95</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/during-the-exhibition.html">During the Exhibition the Studio Will Be Close<sup aria-hidden="true">96</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-third-tiger.html">The Third Tiger<sup aria-hidden="true">97</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/der-eigene-weg-perspektiven-belgischer-kunst.html">Der eigene Weg - Perspektiven belgischer Kunst<sup aria-hidden="true">98</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/cabinet-of-imagination.html">Cabinet of Imagination<sup aria-hidden="true">99</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/manifesto-bianco.html">Manifesto Bianco<sup aria-hidden="true">100</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/busan-biennale.html">Busan Biennale<sup aria-hidden="true">101</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beware-of-the-wolf.html">Beware of the Wolf<sup aria-hidden="true">102</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/inaudita.html">Inaudita<sup aria-hidden="true">103</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/loop-art-and-microeconomy.html">Loop – Art and Microeconomy<sup aria-hidden="true">104</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/wayleave-a-magazine-exhibition.html">Wayleave, a magazine exhibition<sup aria-hidden="true">105</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/urban-interferences.html">Urban Interferences<sup aria-hidden="true">106</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/three-more-stars.html">Three More Stars<sup aria-hidden="true">107</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/tribu-dellarte-situazionismo.html">Tribù dell’arte - Situazionismo<sup aria-hidden="true">108</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sonicity.html">Sonicity<sup aria-hidden="true">109</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/moving-landscapes.html">Moving Landscapes<sup aria-hidden="true">110</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/amsterdam-revisited-adam-eve.html">Amsterdam Revisited: A’dam &amp; Eve<sup aria-hidden="true">111</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/post-tragi-komik.html">Post-tragi-KoMik<sup aria-hidden="true">112</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/anarchitecture.html">Anarchitecture<sup aria-hidden="true">113</sup></a>
-      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/3500-cm2.html">3500 cm2<sup aria-hidden="true">114</sup></a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/koenraad-dedobbeleer.html">Koenraad Dedobbeleer</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/jimmie-durham-the-center-of-the-world.html">Jimmie Durham - The Center of the World</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/yona-friedman-jean-baptiste-decavele-architecture-without-building.html">Yona Friedman Jean-Baptiste Decavèle, - Architecture without building</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/heidrun-holzfeind.html">Heidrun Holzfeind</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rob-johannesma.html">Rob Johannesma</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/benoit-maire.html">Benoît Maire</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pipilotti-rist.html">Pipilotti Rist</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/esther-kokmijer.html">Esther Kokmijer</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/johan-nieuwenhuize.html">Johan Nieuwenhuize</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beaufort-buiten-de-grenzen.html">Beaufort buiten de grenzen</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mark-manders-alycota-frena.html">Mark Manders - Alycota Frena</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ida-ekblad-the-root-cellar.html">Ida Ekblad - The Root Cellar</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/falke-pisano.html">Falke Pisano</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/riccardo-previdi-fraktur.html">Riccardo Previdi - Fraktur</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-abake.html">Published by: Åbäke, Exhibited by De Vleeshal, Loaned by Zeeuwse Bibliotheek</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/annie-ratti-the-shroom-project.html">Annie Ratti - The Shroom Project</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-nomadic-muse.html">The Nomadic Muse</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/room-with-broken-sentence.html">Mark Manders - Room with Broken Sentence</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/pipilotti-rist-grossmut-begatte-mich.html">Pipilotti Rist - Grossmut begatte Mich</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/mandla-reuter-a-plot.html">Mandla Reuter - A Plot</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/fernando-sanchez-castillo-the-tension-between-two-forms-of-resistance.html">Fernando Sanchez Castillo - The Tension Between Two Forms of Resistance</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/bojan-sarcevic-involuntary-twitch.html">Bojan Sarcevic - Involuntary Twitch</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kelly-schacht-one-voice-makes-two-perspectives.html">Kelly Schacht - One Voice Makes Two Perspectives</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/nedko-solakov-quiz-again.html">Nedko Solakov - Quiz (Again)</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/hypothesys-for-an-exhibition.html">Hypothesys for an Exhibition</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/remco-torenbosch-fault.html">Remco Torenbosch - Fault</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/psychosculptures.html">Psychosculptures</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beyond-the-dust.html">Beyond the Dust - Artists Documents Today</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-castillo-corrales.html">Published by: Castillo Corrales</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/published-by-roma-publication.html">Published by: Roma Publication</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/screensaver-open-video-projects.html">Screensaver Open video projects</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/in-deed-certificates-of-authenticity-in-art.html">In Deed: Certificates of Authenticity in Art</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/unfolding.html">Unfolding 20 Years SBKM</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/olaf-nicolai-innere-stimme.html">Olaf Nicolai, (Innere Stimme)</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beyond-the-fragile-geometry-of-sculpture.html">Beyond the Fragile Geometry of Sculpture</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/autumn-of-modernism.html">Autumn of Modernism</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/la-notte.html">La Notte</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/le-jardin-du-sentier-qui-bifurquent.html">Le jardin du sentier qui bifurquent</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/les-sculptures-meurent-aussi.html">Les sculptures meurent aussi</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/carla-accardi-trifft-lucio-fontana.html">Carla Accardi trifft Lucio Fontana</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marta-schweigt-garde-le-silence-le-silence-te-gardera.html">Marta Schweigt, garde le silence, le silence te gardera</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/ad-absurdum.html">Ad Absurdum</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/wenn-eine-reisende-in-einem-winternacht.html">Wenn eine reisende in einem Winternacht</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/andreas-hofer-the-long-tomorrow.html">Andreas Hofer - The Long Tomorrow</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/antonios-dream-a-journey-through-art-and-textile.html">Antonio’s Dream: A Journey Through Art and Textile</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/kronos-e-kairos.html">Kronos e Kairos</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/rossella-biscotti-clara-and-other-specimens.html">Rossella Biscotti, Clara and Other Specimens</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sculture-as-history.html">Sculture as History,</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/laurent-montaron-dioramas.html">Laurent Montaron Dioramas</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/on-site.html">On Site</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/marinus-boezem.html">Marinus Boezem</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/tomaso-de-luca-the-passive-vampire.html">Tomaso De Luca, The Passive Vampire</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sculptures-also-die.html">Also Sculptures Die</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/textile-as-art.html">Textile as Art</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/renee-green-tracing.html">Renée Green Tracing</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/during-the-exhibition.html">During the Exhibition the Studio Will Be Close</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/the-third-tiger.html">The Third Tiger</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/der-eigene-weg-perspektiven-belgischer-kunst.html">Der eigene Weg - Perspektiven belgischer Kunst</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/cabinet-of-imagination.html">Cabinet of Imagination</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/manifesto-bianco.html">Manifesto Bianco</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/busan-biennale.html">Busan Biennale</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/beware-of-the-wolf.html">Beware of the Wolf</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/inaudita.html">Inaudita</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/loop-art-and-microeconomy.html">Loop – Art and Microeconomy</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/wayleave-a-magazine-exhibition.html">Wayleave, a magazine exhibition</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/urban-interferences.html">Urban Interferences</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/three-more-stars.html">Three More Stars</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/tribu-dellarte-situazionismo.html">Tribù dell’arte - Situazionismo</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/sonicity.html">Sonicity</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/moving-landscapes.html">Moving Landscapes</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/amsterdam-revisited-adam-eve.html">Amsterdam Revisited: A’dam &amp; Eve</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/post-tragi-komik.html">Post-tragi-KoMik</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/anarchitecture.html">Anarchitecture</a>
+      <span class="separator" aria-hidden="true">•</span> <a href="exhibitions/3500-cm2.html">3500 cm2</a>
     </div>
   </main>
   <footer class="footer"><div><a href="index.html">Lorenzo Benedetti</a><p>Curator &amp; art historian · Paris</p></div><div><p>Selected archive · Private prototype</p><a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a></div></footer>
+  <script>
+    (() => {
+      const searchBox = document.querySelector(".exhibition-search");
+      const input = document.getElementById("exhibition-search-input");
+      const status = document.querySelector(".exhibition-search-status");
+      const archive = document.getElementById("exhibition-titles");
+
+      if (!searchBox || !input || !status || !archive) return;
+
+      // Ignore accents, punctuation and case.
+      const normalize = value => String(value || "")
+        .normalize("NFD")
+        .replace(/[̀-ͯ]/g, "")
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}]+/gu, " ")
+        .trim();
+
+      const entries = Array.from(archive.querySelectorAll("a[href]")).map(link => {
+        const title = link.cloneNode(true);
+        title.querySelectorAll("sup").forEach(sup => sup.remove());
+        const separator = link.previousElementSibling;
+        return {
+          link,
+          separator: separator && separator.classList.contains("separator")
+            ? separator : null,
+          searchable: normalize([
+            title.textContent,
+            link.dataset.year,
+            link.dataset.place,
+            link.dataset.artists
+          ].join(" "))
+        };
+      });
+
+      let indexing = null;
+      let complete = false;
+      let failed = 0;
+      let cursor = 0;
+      let pendingFrame = false;
+
+      function filter() {
+        const terms = normalize(input.value).split(/\s+/).filter(Boolean);
+        let visible = 0;
+        for (const entry of entries) {
+          const matches = terms.every(term => entry.searchable.includes(term));
+          entry.link.hidden = !matches;
+          if (entry.separator) {
+            entry.separator.hidden = !matches || visible === 0;
+          }
+          if (matches) visible++;
+        }
+
+        if (!terms.length) {
+          status.textContent = "";
+        } else if (!complete) {
+          status.textContent = "Searching the exhibition archive…";
+        } else if (!visible) {
+          status.textContent = failed
+            ? "No results in the available exhibition information."
+            : "No exhibitions found.";
+        } else {
+          status.textContent = visible === 1 ? "1 exhibition" : visible + " exhibitions";
+        }
+
+        if (terms.length && complete && failed) {
+          status.textContent += " Some exhibition pages could not be read.";
+        }
+      }
+
+      function scheduleFilter() {
+        if (pendingFrame) return;
+        pendingFrame = true;
+        requestAnimationFrame(() => {
+          pendingFrame = false;
+          filter();
+        });
+      }
+
+      // Read the existing detail pages on demand, six at a time.
+      // No separate search database is required.
+      async function indexPage(entry) {
+        const url = new URL(entry.link.href, location.href);
+        if (url.origin !== location.origin) return;
+        const response = await fetch(url.href, { credentials: "same-origin" });
+        if (!response.ok) throw new Error("Page unavailable");
+        const page = new DOMParser().parseFromString(await response.text(), "text/html");
+        const content = page.querySelector("main");
+        if (!content) throw new Error("Exhibition content unavailable");
+        content.querySelectorAll("script, style, nav, .detail-back, .gallery-arrow")
+          .forEach(element => element.remove());
+        const walker = page.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+        const words = [];
+        while (walker.nextNode()) words.push(walker.currentNode.nodeValue);
+        entry.searchable += " " + normalize(words.join(" "));
+      }
+
+      function startIndex() {
+        if (indexing) return indexing;
+        async function worker() {
+          while (cursor < entries.length) {
+            const entry = entries[cursor++];
+            try {
+              await indexPage(entry);
+            } catch (error) {
+              failed++;
+            }
+            scheduleFilter();
+          }
+        }
+        indexing = Promise.all(Array.from({ length: Math.min(6, entries.length) }, worker))
+          .then(() => {
+            complete = true;
+            filter();
+          });
+        return indexing;
+      }
+
+      input.addEventListener("input", () => {
+        if (normalize(input.value)) startIndex();
+        filter();
+      });
+
+      searchBox.hidden = false;
+      filter();
+    })();
+  </script>
 </body>
 </html>
