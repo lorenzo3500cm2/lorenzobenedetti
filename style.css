@@ -124,4 +124,48 @@ nav a{padding:12px 0;border-top:1px solid var(--line)}
 
 /* Navigation works even without JavaScript; mobile menu enhances it. */
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:780px){nav{display:flex;flex-direction:row;flex-wrap:wrap;gap:4px 16px}nav a{border:0;padding:5px 0}.menu-toggle{display:none}.js .menu-toggle{display:flex}.js nav:not(.open){display:none}.js nav.open{display:flex;flex-direction:column;gap:0}.js nav.open a{border-top:1px solid var(--line);padding:12px 0}}
+@media(max-width:780px){nav{display:flex;flex-direction:row;flex-wrap:wrap;gap:4px 16px}nav a{border:0;padding:5px 0}.menu-toggle{display:none}.js .menu-toggle{display:flex}.js nav:not(.open){display:none}.js nav.open{display:flex;flex-direction:column;gap:0}.js nav.open a{border-top:1px solid var(--line);padding:12px 0}}/* Exhibition gallery — Desktop slideshow */
+
+.exhibition-gallery {
+    position: relative;
+}
+
+.gallery-arrow {
+    display: none;
+}
+
+@media (min-width: 769px) {
+
+    .exhibition-gallery.gallery-enhanced figure {
+        display: none;
+    }
+
+    .exhibition-gallery.gallery-enhanced figure.is-active {
+        display: block;
+    }
+
+    .exhibition-gallery.gallery-enhanced .gallery-arrow {
+        display: block;
+        position: absolute;
+        top: 45%;
+        transform: translateY(-50%);
+        background: transparent;
+        border: none;
+        color: #000;
+        font-size: 32px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .gallery-prev {
+        left: -50px;
+    }
+
+    .gallery-next {
+        right: -50px;
+    }
+
+    .gallery-arrow:hover {
+        opacity: 0.4;
+    }
+}
