@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="../style.css">
 
   <style>
+
     @font-face {
       font-family: "Bembo Local";
       src: local("Bembo"), local("Bembo Book"),
@@ -45,16 +46,36 @@
       margin-top: 20px;
     }
 
+    /* Immagini */
+
     .exhibition-gallery {
-      margin: 35px 0;
+      width: 80%;
+      max-width: 700px;
+      margin: 40px auto 60px;
+    }
+
+    .exhibition-gallery figure {
+      margin: 0 0 35px;
     }
 
     .exhibition-gallery img {
       width: 100%;
       height: auto;
       display: block;
-      margin-bottom: 30px;
     }
+
+    /* Didascalie */
+
+    .exhibition-gallery figcaption {
+      font-family: var(--serif);
+      font-size: 15px;
+      line-height: 1.5;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+    }
+
+    /* Testo curatoriale */
 
     .cv-note {
       max-width: 850px;
@@ -71,6 +92,18 @@
       font-size: 1.2em;
       font-weight: 400;
       margin: 40px 0 20px;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 768px) {
+      .exhibition-gallery {
+        width: 100%;
+      }
+
+      .exhibition-gallery figcaption {
+        font-size: 14px;
+      }
     }
 
   </style>
@@ -129,28 +162,62 @@
 
     </div>
 
+    <!-- Immagini e didascalie -->
+
     <div class="exhibition-gallery">
 
-      <img src="../images/anarchitecture_1.jpg"
-           alt="Anarchitecture, 1999">
+      <figure>
+        <img src="../images/anarchitecture_1.jpg"
+             alt="Anarchitecture, 1999">
+        <figcaption>
+          <i>Anarchitecture</i>, installation view,
+          De Appel, Amsterdam, 1999.
+        </figcaption>
+      </figure>
 
-      <img src="../images/anarchitecture_2.jpg"
-           alt="Anarchitecture, 1999"
-           loading="lazy">
+      <figure>
+        <img src="../images/anarchitecture_2.jpg"
+             alt="Anarchitecture, 1999"
+             loading="lazy">
+        <figcaption>
+          <i>Anarchitecture</i>, installation view,
+          De Appel, Amsterdam, 1999.
+        </figcaption>
+      </figure>
 
-      <img src="../images/anarchitecture_3.jpg"
-           alt="Anarchitecture, 1999"
-           loading="lazy">
+      <figure>
+        <img src="../images/anarchitecture_3.jpg"
+             alt="Anarchitecture, 1999"
+             loading="lazy">
+        <figcaption>
+          <i>Anarchitecture</i>, installation view,
+          De Appel, Amsterdam, 1999.
+        </figcaption>
+      </figure>
 
-      <img src="../images/anarchitecture_4.jpg"
-           alt="Anarchitecture, 1999"
-           loading="lazy">
+      <figure>
+        <img src="../images/anarchitecture_4.jpg"
+             alt="Anarchitecture, 1999"
+             loading="lazy">
+        <figcaption>
+          <i>Anarchitecture</i>, installation view,
+          De Appel, Amsterdam, 1999.
+        </figcaption>
+      </figure>
 
-      <img src="../images/anarchitecture_5.jpg"
-           alt="Anarchitecture, 1999"
-           loading="lazy">
+      <figure>
+        <img src="../images/anarchitecture_5.jpg"
+             alt="Anarchitecture, 1999"
+             loading="lazy">
+        <figcaption>
+          <i>Anarchitecture</i>, installation view,
+          De Appel, Amsterdam, 1999.
+        </figcaption>
+      </figure>
 
     </div>
+
+    <!-- Testo curatoriale -->
 
     <div class="cv-note">
 
@@ -224,6 +291,7 @@
   </main>
 
   <footer class="footer">
+
     <div>
       <a href="../index.html">Lorenzo Benedetti</a>
       <p>Curator &amp; art historian · Paris</p>
@@ -237,6 +305,7 @@
         3500 cm² ↗
       </a>
     </div>
+
   </footer>
 
 </body>
