@@ -8,7 +8,7 @@
   <title>3500 cm² — Lorenzo Benedetti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <style>
     @font-face {
@@ -38,6 +38,17 @@
       font-size: 17px;
       text-decoration: underline;
       text-underline-offset: .2em;
+    }
+    .project-intro {
+      max-width: 760px;
+      margin: 45px auto 0;
+      font-size: clamp(20px, 2.4vw, 27px);
+      line-height: 1.5;
+      text-align: left;
+    }
+    .project-intro p + p { margin-top: 1em; }
+    @media (max-width: 560px) {
+      .project-intro { margin-top: 30px; }
     }
     /* Artists list */
     .project-artists { margin: clamp(55px, 8vw, 105px) auto 80px; max-width: 1030px; text-align: center; }
@@ -83,6 +94,11 @@
     <div class="project-heading">
       <h1>3500 cm²</h1>
       <a class="project-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500cm2.org ↗</a>
+    </div>
+
+    <div class="project-intro">
+      <p>3500 cm² is an ongoing curatorial and publishing project that explores the poster as an exhibition space in its own right. Artists are invited to conceive works specifically for this printed format, which are distributed free of charge and circulate beyond the conventional spaces of museums and galleries.</p>
+      <p>Rather than serving as documentation or publicity, the poster becomes an exhibition in itself: a mobile surface that brings art into everyday contexts and establishes a direct relationship between the artwork and its audience. Through the production, circulation and redistribution of printed works, 3500 cm² investigates alternative ways of exhibiting art and making it accessible.</p>
     </div>
 
     <!-- Artists list: start -->
