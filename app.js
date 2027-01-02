@@ -67,3 +67,55 @@ if(search&&period&&archive){
     showImage(currentIndex);
 
 });
+
+/* Cross-reference artists and exhibitions */
+
+document.querySelectorAll(".detail-layout dt").forEach(label => {
+
+    if (!/^Artists(?:\s*\/\s*contributors)?$/i.test(label.textContent.trim())) return;
+
+    const list = label.nextElementSibling;
+
+    if (!list || list.tagName !== "DD" || list.querySelector("a")) return;
+
+    const artists = list.textContent.split(";")
+        .map(name => name.trim())
+        .filter(Boolean);
+
+    list.textContent = "";
+
+    artists.forEach((name, index) => {
+
+        const link = document.createElement("a");
+
+        link.href = "../exhibitions.html?artist=" +
+                    encodeURIComponent(name);
+
+        link.textContent = name;
+        link.className = "artist-project-link";
+
+        if (index > 0) {
+            list.append("; ");
+        }
+
+        list.append(link);
+    });
+});
+
+/* Open the exhibition archive with the artist already selected */
+
+const selectedArtist = new URLSearchParams(
+    window.location.search
+).get("artist");
+
+const exhibitionSearch = document.getElementById(
+    "exhibition-search-input"
+);
+
+if (selectedArtist && exhibitionSearch) {
+    exhibitionSearch.value = selectedArtist;
+
+    exhibitionSearch.dispatchEvent(
+        new Event("input", { bubbles: true })
+    );
+}
