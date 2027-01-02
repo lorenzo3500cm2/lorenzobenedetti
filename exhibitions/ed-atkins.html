@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ed Atkins — Lorenzo Benedetti">
+  <meta name="description" content="Ed Atkins, The Sun and Low Realisms, XXIX CSAV – Artists’ Research Laboratory, Fondazione Antonio Ratti, Como, 2025.">
   <meta name="robots" content="noindex, nofollow">
-  <title>Ed Atkins — Lorenzo Benedetti</title>
+  <title>Ed Atkins — The Sun / Low Realisms — Lorenzo Benedetti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
   <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
   <style>
-    /* Bembo is used when installed. Cardo is the freely available web fallback. */
     @font-face {
       font-family: "Bembo Local";
       src: local("Bembo"), local("Bembo Book"), local("Bembo Std"), local("Bembo MT"), local("Bembo Roman");
@@ -21,26 +19,52 @@
       font-display: swap;
     }
     :root {
-      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", "Cardo", Georgia, serif;
+      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", Cardo, Georgia, serif;
       --sans: var(--serif);
       --paper: #fff;
     }
     body { font-family: var(--serif); background: #fff; }
-    .cv-heading { text-align: center; padding: 48px 0 0; }
-    .cv-heading h1 { font-family: var(--serif); font-size: clamp(42px, 6.4vw, 88px); font-weight: 400; line-height: 1.05; letter-spacing: -.025em; }
-    .cv-heading .cv-name { display: block; margin-bottom: 12px; }
-    .cv-heading .cv-label { display: block; text-transform: uppercase; }
-    .cv-titles { margin: clamp(64px, 9vw, 130px) auto 80px; max-width: 1030px; text-align: center; font-size: clamp(25px, 3.2vw, 43px); font-weight: 400; line-height: 1.36; letter-spacing: -.025em; }
-    .cv-titles a { color: #151515; text-decoration: none; }
-    .cv-titles a:hover, .cv-titles a:focus-visible { text-decoration: underline; text-underline-offset: .12em; color: #79342d; }
-    .cv-titles sup { font-size: .56em; line-height: 0; vertical-align: super; }
-    .cv-titles .separator { white-space: nowrap; padding: 0 .11em; }
-    .cv-note { max-width: 850px; margin: 35px 0 75px; font-size: clamp(20px, 2.4vw, 29px); line-height: 1.5; }
+    .detail-title h1 small { font-size: .65em; font-style: italic; }
+    .detail-title .exhibition-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(18px, 2.2vw, 28px);
+      line-height: 1.5;
+      color: #333;
+      max-width: 1000px;
+      margin-top: 20px;
+    }
+    .exhibition-gallery {
+      width: 80%;
+      max-width: 700px;
+      margin: 40px auto 60px;
+    }
+    .exhibition-gallery figure { margin: 0 0 35px; }
+    .exhibition-gallery img { width: 100%; height: auto; display: block; }
+    .exhibition-gallery figcaption {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+    }
+    .cv-note {
+      max-width: 850px;
+      margin: 35px 0 75px;
+      font-size: clamp(20px, 2.4vw, 29px);
+      line-height: 1.5;
+    }
     .cv-note p { margin: 0 0 1em; }
-    @media (max-width: 560px) {
-      .cv-heading { padding-top: 40px; }
-      .cv-heading h1 { font-size: clamp(35px, 9vw, 52px); }
-      .cv-titles { font-size: clamp(23px, 6.4vw, 30px); line-height: 1.38; margin-top: 60px; }
+    .cv-note h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      margin: 40px 0 15px;
+    }
+    .cv-note .source-link { font-size: 17px; }
+    .artist-project-link { color: inherit; text-decoration: none; }
+    .artist-project-link:hover,
+    .artist-project-link:focus-visible { color: #79342d; text-decoration: underline; text-underline-offset: .12em; }
+    @media (max-width: 768px) {
+      .exhibition-gallery { width: 100%; }
     }
   </style>
   <script defer src="../app.js"></script>
@@ -56,19 +80,111 @@
       <a href="../writings.html">Writings</a>
       <a href="../research.html">Research</a>
       <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </nav>
   </header>
+
   <main id="main" tabindex="-1">
     <a class="detail-back" href="../exhibitions.html">← Exhibition archive</a>
+
     <div class="detail-title">
-      <h1>Ed Atkins</h1>
+      <h1><a class="artist-project-link" href="../exhibitions.html?artist=Ed%20Atkins">Ed Atkins</a><small>The Sun / Low Realisms</small></h1>
+      <p class="exhibition-subtitle">
+        Fondazione Antonio Ratti, Como, Italy<br>
+        XXIX CSAV – Artists’ Research Laboratory · 30 June – 25 July 2025<br>
+        Performance: Teatro Sociale di Como · 15 July 2025
+      </p>
     </div>
-    <!-- Add approved installation photographs and credits here. -->
+
+    <!-- Add the exhibition-gallery here when photographs are available. -->
+
     <div class="cv-note">
-      <p>Low Realism, Fondazione Ratti, Como 2025</p>
-      
+      <h2>The Sun</h2>
+      <p>
+        On 15 July 2025, Ed Atkins presented <i>The Sun</i> at the Teatro
+        Sociale di Como, as part of the public programme of the XXIX CSAV –
+        Artists’ Research Laboratory at Fondazione Antonio Ratti.
+      </p>
+      <p>
+        The performance revolved around Gilbert Sorrentino’s poem
+        <i>The Morning Roundup</i> (1971), which Atkins repeatedly recited,
+        alternating the reading with songs. The recurrence of the poem
+        exposed the distance between the desire to express a feeling and
+        the capacity of words to convey it. Through repetition, the
+        relationship between language, memory and loss became a temporal
+        and embodied experience, shaped by the presence of the performer
+        and the audience.
+      </p>
+      <p>
+        In the context of Atkins’ investigation of digital representation,
+        the live event shifted the question of realism towards the
+        vulnerability of the human voice and the experience of duration.
+      </p>
+
+      <h2>XXIX CSAV – Artists’ Research Laboratory: Low Realisms</h2>
+      <p>
+        Ed Atkins was the invited artist for the 29th edition of the CSAV,
+        held at Fondazione Antonio Ratti in Como from 30 June to 25 July
+        2025. Under the title <i>Low Realisms</i>, the workshop brought
+        together seventeen international artists to investigate the
+        unstable relationship between realism and artifice, examining
+        how artistic conventions shape what we recognise as reality.
+      </p>
+      <p>
+        Workshops, collective readings, discussions, film screenings and
+        performative encounters provided a framework for considering
+        forms of realism that do not depend on illusion or technical
+        perfection. Instead, the programme explored how the visible
+        construction of an image, narrative or performance might produce
+        an experience that feels closer to life.
+      </p>
+      <p>
+        <i>The Sun</i> extended this collective research into a public
+        performance, making the act of communication itself the subject
+        of the work.
+      </p>
+      <p>
+        Director: Annie Ratti<br>
+        Associate Directors: Lorenzo Benedetti and Gregorio Magnani<br>
+        Invited Artist: Ed Atkins
+      </p>
+
+      <h2>Publication</h2>
+      <p>
+        <i>Lo</i>, 2025.<br>
+        Edited by Gregorio Magnani.<br>
+        Published by Fondazione Antonio Ratti ETS.<br>
+        Graphic design: Wolfe Hall.<br>
+        175 pages, English, black and white.
+      </p>
+      <p>
+        Developed from the workshop, <i>Lo</i> continues the collective
+        investigation of digital realism through contributions by Atkins,
+        participants and members of the programme.
+      </p>
+
+      <div class="source-links">
+        <a class="text-link source-link"
+           href="https://fondazioneratti.org/projects/the-sun"
+           target="_blank" rel="noopener noreferrer">The Sun — Performance <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://fondazioneratti.org/projects/xxix-csav-artists-research-laboratory-low-realisms-2"
+           target="_blank" rel="noopener noreferrer">CSAV 2025 — Low Realisms <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://fondazioneratti.org/publications/lo"
+           target="_blank" rel="noopener noreferrer">Lo — Publication <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </main>
-  <footer class="footer"><div><a href="../index.html">Lorenzo Benedetti</a><p>Curator &amp; art historian · Paris</p></div><div><p>Selected archive · Private prototype</p><a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a></div></footer>
+
+  <footer class="footer">
+    <div>
+      <a href="../index.html">Lorenzo Benedetti</a>
+      <p>Curator &amp; art historian · Paris</p>
+    </div>
+    <div>
+      <a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
 </body>
 </html>
