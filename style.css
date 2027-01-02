@@ -210,3 +210,16 @@ nav a {
         padding: 18px 22px;
     }
 }
+
+.artist-project-link {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.artist-project-link:hover,
+.artist-project-link:focus-visible {
+    color: #79342d;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
