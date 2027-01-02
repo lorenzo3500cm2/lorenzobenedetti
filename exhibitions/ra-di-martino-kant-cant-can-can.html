@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rä di Martino - Kant Can’t Can-can — Lorenzo Benedetti">
+  <meta name="description" content="Rä di Martino, Kant Can’t Can-can, Fondazione Giuliani, Rome, 2025 — curated by Lorenzo Benedetti.">
   <meta name="robots" content="noindex, nofollow">
-  <title>Rä di Martino - Kant Can’t Can-can — Lorenzo Benedetti</title>
+  <title>Rä di Martino — Kant Can’t Can-can — Lorenzo Benedetti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
   <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
   <style>
-    /* Bembo is used when installed. Cardo is the freely available web fallback. */
     @font-face {
       font-family: "Bembo Local";
       src: local("Bembo"), local("Bembo Book"), local("Bembo Std"), local("Bembo MT"), local("Bembo Roman");
@@ -21,26 +19,52 @@
       font-display: swap;
     }
     :root {
-      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", "Cardo", Georgia, serif;
+      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", Cardo, Georgia, serif;
       --sans: var(--serif);
       --paper: #fff;
     }
     body { font-family: var(--serif); background: #fff; }
-    .cv-heading { text-align: center; padding: 48px 0 0; }
-    .cv-heading h1 { font-family: var(--serif); font-size: clamp(42px, 6.4vw, 88px); font-weight: 400; line-height: 1.05; letter-spacing: -.025em; }
-    .cv-heading .cv-name { display: block; margin-bottom: 12px; }
-    .cv-heading .cv-label { display: block; text-transform: uppercase; }
-    .cv-titles { margin: clamp(64px, 9vw, 130px) auto 80px; max-width: 1030px; text-align: center; font-size: clamp(25px, 3.2vw, 43px); font-weight: 400; line-height: 1.36; letter-spacing: -.025em; }
-    .cv-titles a { color: #151515; text-decoration: none; }
-    .cv-titles a:hover, .cv-titles a:focus-visible { text-decoration: underline; text-underline-offset: .12em; color: #79342d; }
-    .cv-titles sup { font-size: .56em; line-height: 0; vertical-align: super; }
-    .cv-titles .separator { white-space: nowrap; padding: 0 .11em; }
-    .cv-note { max-width: 850px; margin: 35px 0 75px; font-size: clamp(20px, 2.4vw, 29px); line-height: 1.5; }
+    .detail-title h1 small { font-size: .65em; font-style: italic; }
+    .detail-title .exhibition-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(18px, 2.2vw, 28px);
+      line-height: 1.5;
+      color: #333;
+      max-width: 1000px;
+      margin-top: 20px;
+    }
+    .exhibition-gallery {
+      width: 80%;
+      max-width: 700px;
+      margin: 40px auto 60px;
+    }
+    .exhibition-gallery figure { margin: 0 0 35px; }
+    .exhibition-gallery img { width: 100%; height: auto; display: block; }
+    .exhibition-gallery figcaption {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+    }
+    .cv-note {
+      max-width: 850px;
+      margin: 35px 0 75px;
+      font-size: clamp(20px, 2.4vw, 29px);
+      line-height: 1.5;
+    }
     .cv-note p { margin: 0 0 1em; }
-    @media (max-width: 560px) {
-      .cv-heading { padding-top: 40px; }
-      .cv-heading h1 { font-size: clamp(35px, 9vw, 52px); }
-      .cv-titles { font-size: clamp(23px, 6.4vw, 30px); line-height: 1.38; margin-top: 60px; }
+    .cv-note h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      margin: 40px 0 15px;
+    }
+    .cv-note .source-link { font-size: 17px; }
+    .artist-project-link { color: inherit; text-decoration: none; }
+    .artist-project-link:hover,
+    .artist-project-link:focus-visible { color: #79342d; text-decoration: underline; text-underline-offset: .12em; }
+    @media (max-width: 768px) {
+      .exhibition-gallery { width: 100%; }
     }
   </style>
   <script defer src="../app.js"></script>
@@ -56,19 +80,90 @@
       <a href="../writings.html">Writings</a>
       <a href="../research.html">Research</a>
       <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </nav>
   </header>
+
   <main id="main" tabindex="-1">
     <a class="detail-back" href="../exhibitions.html">← Exhibition archive</a>
+
     <div class="detail-title">
-      <h1>Rä di Martino - Kant Can’t Can-can</h1>
+      <h1><a href="../exhibitions.html?artist=R%C3%A4%20di%20Martino" class="artist-project-link">Rä di Martino</a><small>Kant Can’t Can-can</small></h1>
+      <p class="exhibition-subtitle">
+        Fondazione Giuliani, Rome, Italy<br>
+        17 April – 28 June 2025 (opening: 16 April)<br>
+        Curated by Lorenzo Benedetti
+      </p>
     </div>
-    <!-- Add approved installation photographs and credits here. -->
+
+    <!-- Add the exhibition-gallery here when photographs are available. -->
+
     <div class="cv-note">
-      <p>Fondazione Giuliani, Roma 2025</p>
-      
+      <p>
+        <i>Kant Can’t Can-can</i>, the solo exhibition by Rä di Martino at
+        Fondazione Giuliani, explored the interplay of sculpture, moving
+        images and music. The artist brought together digitally animated
+        sequences and ceramic works developed for the exhibition, establishing
+        a dialogue between the immaterial world of the video and the tangible
+        presence of objects in the gallery.
+      </p>
+      <p>
+        At the centre of the project was <i>Kant Can’t</i> (2024), an animation
+        developed using 3D game technology. Its imaginary landscape is
+        inhabited by astronauts, gigantic insects and fragments of bodies
+        that appear like archaeological discoveries from an unknown world.
+        Shifts in scale and perspective destabilise the perception of reality,
+        turning the astronaut’s journey into an exploration of the limits of
+        knowledge and the ambiguity of human experience. The exhibition
+        introduced a new episode in which the astronaut floats in space,
+        encountering luminous forms and engaging with them through song.
+      </p>
+      <p>
+        By bringing the language of animation into contact with ceramics
+        and sound, the exhibition considered how images and objects can
+        construct different experiences of time and reality.
+      </p>
+
+      <h2>3500 cm² × A-HEAD Project</h2>
+      <p>
+        The exhibition also connects with the collaboration between
+        <a href="3500-cm2.html">3500 cm²</a> and A-HEAD Project
+        (Angelo Azzurro Onlus). Rä di Martino contributed the artist’s poster
+        <i>Kant Can’t</i> (2025), number 109 in the 3500 cm² series.
+        The poster was subsequently presented and distributed free of charge
+        on 18 October 2025 at the Mental Health Center of Vetralla, on the
+        occasion of the inauguration of the first permanent collection in
+        the framework of this collaboration.
+      </p>
+      <p>
+        Through a 50 × 70 cm printed format, the project extends the work’s
+        circulation beyond the exhibition space, bringing contemporary art
+        into everyday environments of care and promoting cultural
+        accessibility and inclusion.
+      </p>
+
+      <div class="source-links">
+        <a class="text-link source-link"
+           href="https://www.comitatofondazioni.it/mostre-ed-eventi/kant-cant-can-can/"
+           target="_blank" rel="noopener noreferrer">Exhibition documentation <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://3500cm2.org/en/ra-di-martino-2.html"
+           target="_blank" rel="noopener noreferrer">3500 cm² — Poster #109 <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://3500cm2.org/en/news.html"
+           target="_blank" rel="noopener noreferrer">3500 cm² × A-HEAD Project <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </main>
-  <footer class="footer"><div><a href="../index.html">Lorenzo Benedetti</a><p>Curator &amp; art historian · Paris</p></div><div><p>Selected archive · Private prototype</p><a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a></div></footer>
+
+  <footer class="footer">
+    <div>
+      <a href="../index.html">Lorenzo Benedetti</a>
+      <p>Curator &amp; art historian · Paris</p>
+    </div>
+    <div>
+      <a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
 </body>
 </html>
