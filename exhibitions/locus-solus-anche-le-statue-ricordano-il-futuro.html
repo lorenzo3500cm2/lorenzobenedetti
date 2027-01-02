@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Locus Solus - Anche le statue ricordano il futuro — Lorenzo Benedetti">
+  <meta name="description" content="Locus Solus. Anche le statue ricordano il futuro, Istituto Svizzero, Rome, 2026 — curated by Lorenzo Benedetti.">
   <meta name="robots" content="noindex, nofollow">
-  <title>Locus Solus - Anche le statue ricordano il futuro — Lorenzo Benedetti</title>
+  <title>Locus Solus — Anche le statue ricordano il futuro — Lorenzo Benedetti</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
   <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
   <style>
-    /* Bembo is used when installed. Cardo is the freely available web fallback. */
     @font-face {
       font-family: "Bembo Local";
       src: local("Bembo"), local("Bembo Book"), local("Bembo Std"), local("Bembo MT"), local("Bembo Roman");
@@ -21,26 +19,56 @@
       font-display: swap;
     }
     :root {
-      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", "Cardo", Georgia, serif;
+      --serif: "Bembo Local", Bembo, "Bembo Book", "Bembo Std", Cardo, Georgia, serif;
       --sans: var(--serif);
       --paper: #fff;
     }
     body { font-family: var(--serif); background: #fff; }
-    .cv-heading { text-align: center; padding: 48px 0 0; }
-    .cv-heading h1 { font-family: var(--serif); font-size: clamp(42px, 6.4vw, 88px); font-weight: 400; line-height: 1.05; letter-spacing: -.025em; }
-    .cv-heading .cv-name { display: block; margin-bottom: 12px; }
-    .cv-heading .cv-label { display: block; text-transform: uppercase; }
-    .cv-titles { margin: clamp(64px, 9vw, 130px) auto 80px; max-width: 1030px; text-align: center; font-size: clamp(25px, 3.2vw, 43px); font-weight: 400; line-height: 1.36; letter-spacing: -.025em; }
-    .cv-titles a { color: #151515; text-decoration: none; }
-    .cv-titles a:hover, .cv-titles a:focus-visible { text-decoration: underline; text-underline-offset: .12em; color: #79342d; }
-    .cv-titles sup { font-size: .56em; line-height: 0; vertical-align: super; }
-    .cv-titles .separator { white-space: nowrap; padding: 0 .11em; }
-    .cv-note { max-width: 850px; margin: 35px 0 75px; font-size: clamp(20px, 2.4vw, 29px); line-height: 1.5; }
+    .detail-title h1 small { font-size: .65em; font-style: italic; }
+    .detail-title .exhibition-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(18px, 2.2vw, 28px);
+      line-height: 1.5;
+      color: #333;
+      max-width: 1000px;
+      margin-top: 20px;
+    }
+    .exhibition-gallery {
+      width: 80%;
+      max-width: 700px;
+      margin: 40px auto 60px;
+    }
+    .exhibition-gallery figure { margin: 0 0 35px; }
+    .exhibition-gallery img { width: 100%; height: auto; display: block; }
+    .exhibition-gallery figcaption {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+    }
+    .cv-note {
+      max-width: 850px;
+      margin: 35px 0 75px;
+      font-size: clamp(20px, 2.4vw, 29px);
+      line-height: 1.5;
+    }
     .cv-note p { margin: 0 0 1em; }
-    @media (max-width: 560px) {
-      .cv-heading { padding-top: 40px; }
-      .cv-heading h1 { font-size: clamp(35px, 9vw, 52px); }
-      .cv-titles { font-size: clamp(23px, 6.4vw, 30px); line-height: 1.38; margin-top: 60px; }
+    .cv-note h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      margin: 40px 0 15px;
+    }
+    .cv-note .source-link { font-size: 17px; }
+    .cv-note .artist-project-link { color: inherit; text-decoration: none; }
+    .cv-note .artist-project-link:hover,
+    .cv-note .artist-project-link:focus-visible {
+      color: #79342d;
+      text-decoration: underline;
+      text-underline-offset: .15em;
+    }
+    @media (max-width: 768px) {
+      .exhibition-gallery { width: 100%; }
     }
   </style>
   <script defer src="../app.js"></script>
@@ -56,19 +84,86 @@
       <a href="../writings.html">Writings</a>
       <a href="../research.html">Research</a>
       <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </nav>
   </header>
+
   <main id="main" tabindex="-1">
     <a class="detail-back" href="../exhibitions.html">← Exhibition archive</a>
+
     <div class="detail-title">
-      <h1>Locus Solus - Anche le statue ricordano il futuro</h1>
+      <h1>Locus Solus<small>Anche le statue ricordano il futuro</small></h1>
+      <p class="exhibition-subtitle">
+        Istituto Svizzero, Villa Maraini, Rome, Italy<br>
+        26 June 2026<br>
+        Curated by Lorenzo Benedetti
+      </p>
     </div>
-    <!-- Add approved installation photographs and credits here. -->
+
+    <!-- Add the exhibition-gallery here when photographs are available. -->
+
     <div class="cv-note">
-      
-      <!-- Add exhibition details here. -->
+      <h2>Participants — Roma Calling 2025/2026</h2>
+      <p class="participants">
+        <a class="artist-project-link" href="../exhibitions.html?artist=Sultan%20%C3%87oban">Sultan Çoban</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Alexis%20Di%20Santolo">Alexis Di Santolo</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Isabella%20Foglia">Isabella Foglia</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Paul%20Hutzli">Paul Hutzli</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=margaretha%20j%C3%BCngling">margaretha jüngling</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Amelia%20Juri">Amelia Juri</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Viola%20Leddi">Viola Leddi</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Tobias%20Oswald">Tobias Oswald</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Caterina%20Schorer">Caterina Schorer</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Gabriel%20St%C3%B6ckli">Gabriel Stöckli</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Cinzia%20Tuena">Cinzia Tuena</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Jacopo%20Zani">Jacopo Zani</a>;
+        <a class="artist-project-link" href="../exhibitions.html?artist=Eva%20Zornio">Eva Zornio</a>.
+      </p>
+      <p>Closing DJ set: Sandra Mason.</p>
+
+      <p>
+        <i>Locus Solus. Anche le statue ricordano il futuro</i> marked the
+        conclusion of the 2025/2026 Roma Calling residency programme at
+        Istituto Svizzero. Bringing together artistic and scholarly practices,
+        the project took Raymond Roussel's novel <i>Locus Solus</i> as a point
+        of departure for reflecting on the coexistence of different
+        temporalities within a single place.
+      </p>
+      <p>
+        The figure of the statue became a means of questioning the
+        relationship between historical memory and possible futures,
+        between the immobility of sculpture and the movement of bodies
+        and images. Villa Maraini and its garden formed the setting for
+        a series of interventions, installations, performances and
+        encounters in which research conducted during the residency
+        acquired new forms. The project approached the exhibition as a
+        space where artistic experimentation and historical inquiry could
+        intersect, and where the past could be reimagined rather than
+        simply preserved.
+      </p>
+
+      <div class="source-links">
+        <a class="text-link source-link"
+           href="https://www.istitutosvizzero.it/en/residenze/locus-solus/"
+           target="_blank" rel="noopener noreferrer">Istituto Svizzero — Project documentation <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://www.istitutosvizzero.it/wp-content/uploads/2026/06/IS-A4-EVENTOFINALE2026-EN-steso.pdf"
+           target="_blank" rel="noopener noreferrer">Programme and exhibition map (PDF) <span aria-hidden="true">↗</span></a>
+        <a class="text-link source-link"
+           href="https://flash---art.it/2026/06/locus-solus-anche-le-statue-ricordano-il-futuro/"
+           target="_blank" rel="noopener noreferrer">Flash Art <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </main>
-  <footer class="footer"><div><a href="../index.html">Lorenzo Benedetti</a><p>Curator &amp; art historian · Paris</p></div><div><p>Selected archive · Private prototype</p><a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a></div></footer>
+
+  <footer class="footer">
+    <div>
+      <a href="../index.html">Lorenzo Benedetti</a>
+      <p>Curator &amp; art historian · Paris</p>
+    </div>
+    <div>
+      <a class="text-link" href="https://3500cm2.org/en/3500cm2.html" target="_blank" rel="noopener noreferrer">3500 cm² <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
 </body>
 </html>
